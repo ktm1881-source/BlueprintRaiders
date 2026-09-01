@@ -1,0 +1,16 @@
+{
+  "name": "blueprint-raiders",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Blueprint Raiders: Systems Architect \u2014 an offline PWA that teaches Unreal Engine 5 Blueprints from zero.",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "sim": "node tools/sim.mjs",
+    "build": "node tools/build.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "pwa": "node tools/pwa.mjs",
+    "icons": "python3 tools/make-icons.py",
+    "ship": "npm run validate && npm run sim && npm run build && npm run smoke && npm run pwa"
+  }
+}
